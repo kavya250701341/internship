@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monthly Bill Tracker</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eeeeee;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.container {
+    width: 650px;
+    min-height: 850px;
+    background-color: white;
+    margin: auto;
+    padding: 18px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+h1 {
+    font-size: 27px;
+    font-weight: bold;
+    color: #333333;
+}
+
+.month {
+    display: flex;
+    align-items: center;
+    border: 1px solid #999;
+    padding: 5px;
+    width: 240px;
+}
+
+.month label {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.month input {
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 3px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+th, td {
+    border: 1px solid #aaaaaa;
+    text-align: center;
+}
+
+th {
+    height: 32px;
+    font-size: 12px;
+    background-color: #ffffff;
+}
+
+td {
+    height: 29px;
+}
+
+td input[type="text"],
+td input[type="number"] {
+    width: 95%;
+    height: 25px;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 12px;
+}
+
+td input[type="checkbox"] {
+    width: 15px;
+    height: 15px;
+    cursor: pointer;
+}
+
+th:nth-child(1) {
+    width: 27%;
+}
+
+th:nth-child(2) {
+    width: 14%;
+}
+
+th:nth-child(3) {
+    width: 18%;
+}
+
+th:nth-child(4) {
+    width: 18%;
+}
+
+th:nth-child(5) {
+    width: 12%;
+}
+
+th:nth-child(6) {
+    width: 11%;
+}
+
+.total {
+    text-align: right;
+    margin-top: 12px;
+    margin-right: 65px;
+    font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>Monthly Bill Tracker</h1>
+
+        <div class="month">
+            <label>MONTH:</label>
+            <input type="text">
+        </div>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>BILL</th>
+                <th>DUE DATE</th>
+                <th>AMOUNT DUE</th>
+                <th>AMOUNT PAID</th>
+                <th>METHOD</th>
+                <th>PAID</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <!-- 25 Rows -->
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+            <tr><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="number"></td><td><input type="text"></td><td><input type="checkbox"></td></tr>
+        </tbody>
+    </table>
+
+    <div class="total">
+        <b>TOTAL:</b> __________________
+    </div>
+
+</div>
+
+</body>
+</html>
